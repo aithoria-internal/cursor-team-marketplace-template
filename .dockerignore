@@ -14,3 +14,13 @@ tests
 *.tfplan
 *.tfstate
 errored.tfstate
+
+# Secrets (alle Unterordner)
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
